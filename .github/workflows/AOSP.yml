@@ -28,7 +28,7 @@ jobs:
                                     
     - name: Fetch BakaSU
       run: |
-            curl -LSs "https://raw.githubusercontent.com/Baka-SU/BakaSU/main/kernel/setup.sh" | sh
+            curl -LSs "https://raw.githubusercontent.com/Baka-SU/BakaSU/main/kernel/setup.sh" | sh -s c0c96a40
 
     - name: AOSP Dimensi
       run: |
