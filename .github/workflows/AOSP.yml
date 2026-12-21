@@ -26,9 +26,9 @@ jobs:
             git clone https://github.com/greenforce-project/gcc-arm64 -b main --depth=1 gcc64
             git clone https://github.com/greenforce-project/gcc-arm -b main --depth=1 gcc32
                                     
-    - name: Fetch KernelSU-SuSFS
+    - name: Fetch BakaSU
       run: |
-            curl -LSs "https://raw.githubusercontent.com/buildkernel1/KernelSU-Next/next-susfs/kernel/setup.sh" | bash -s next-susfs  
+            curl -LSs "https://raw.githubusercontent.com/Baka-SU/BakaSU/main/kernel/setup.sh" | sh
 
     - name: AOSP Dimensi
       run: |
